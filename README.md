@@ -10,6 +10,6 @@
 
 Una vez instalada, la app se actualiza sola: cuando hay una versión nueva aparece el botón **«Nueva versión»**.
 
-Los datos se guardan en cada ordenador, en `Documentos\21 Hub`.
+Los datos se guardan en cada ordenador, en `C:\Users\(tu usuario)\21 Hub`.
 
 © 2026 21 Engineering Works. Todos los derechos reservados.
